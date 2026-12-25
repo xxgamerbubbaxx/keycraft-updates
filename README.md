@@ -1,5 +1,7 @@
-# KeyCraft updates
+# KeyCraft
 
-Downloads for the KeyCraft Android keyboard. The app reads `latest.txt` to find new versions.
+A customizable Android keyboard. Needs Android 7 or newer.
 
-To install by hand, download the newest `KeyCraft-*.apk`. Needs Android 7 or newer.
+**[Download the newest version](https://github.com/xxgamerbubbaxx/keycraft-updates/raw/main/KeyCraft.apk)**
+
+After that, the app updates itself. It reads `latest.txt` to find new versions.

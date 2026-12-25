@@ -1,5 +1,5 @@
-version=8
-name=1.7
-file=KeyCraft-8.apk
-sha256=d70cc087b0e99da8581307acaed859034fce7aac8ee8080a7dd6803d3801ac99
-notes=Finds new updates faster.
+version=9
+name=1.8
+file=KeyCraft-9.apk
+sha256=84dc6c8fee2fcb013f011da56d8d1568016172721ee1b918c40984765022eac7
+notes=Put your own pictures on the keys.
