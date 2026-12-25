@@ -1,5 +1,5 @@
-version=6
-name=1.5
-file=KeyCraft-6.apk
-sha256=e3b572d681ca8fc68eaba5622781c3beb7480f7592c9b12de4bbd67ac8fce2ec
-notes=Bigger letters and icons that are easier to read over photos.
+version=7
+name=1.6
+file=KeyCraft-7.apk
+sha256=c6d6aa7c8c34700cbc9c891c8896cf67d7e3aa0f1a4e400d6b4f43782176240b
+notes=Pick your own pictures to pop up when you press a key.
