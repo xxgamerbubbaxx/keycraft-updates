@@ -1,5 +1,5 @@
-version=5
-name=1.4
-file=KeyCraft-5.apk
-sha256=f8924c1cde044a92d3597662c6bff71b8e73f672779084e3e959a5a0015efe3a
-notes=The number row is now always on.
+version=6
+name=1.5
+file=KeyCraft-6.apk
+sha256=e3b572d681ca8fc68eaba5622781c3beb7480f7592c9b12de4bbd67ac8fce2ec
+notes=Bigger letters and icons that are easier to read over photos.
