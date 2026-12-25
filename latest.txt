@@ -1,5 +1,5 @@
-version=7
-name=1.6
-file=KeyCraft-7.apk
-sha256=c6d6aa7c8c34700cbc9c891c8896cf67d7e3aa0f1a4e400d6b4f43782176240b
-notes=Pick your own pictures to pop up when you press a key.
+version=8
+name=1.7
+file=KeyCraft-8.apk
+sha256=d70cc087b0e99da8581307acaed859034fce7aac8ee8080a7dd6803d3801ac99
+notes=Finds new updates faster.
