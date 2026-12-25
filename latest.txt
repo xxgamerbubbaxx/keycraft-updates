@@ -1,0 +1,5 @@
+version=4
+name=1.3
+file=KeyCraft-4.apk
+sha256=23ded4e79e66162c4bebb732979ddeee7979d92705ae4af0ad86a2da95ece559
+notes=Adds automatic updates.
