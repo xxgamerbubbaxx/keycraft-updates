@@ -1,5 +1,5 @@
-version=4
-name=1.3
-file=KeyCraft-4.apk
-sha256=23ded4e79e66162c4bebb732979ddeee7979d92705ae4af0ad86a2da95ece559
-notes=Adds automatic updates.
+version=5
+name=1.4
+file=KeyCraft-5.apk
+sha256=f8924c1cde044a92d3597662c6bff71b8e73f672779084e3e959a5a0015efe3a
+notes=The number row is now always on.
